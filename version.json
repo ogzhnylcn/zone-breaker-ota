@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "label": "v1.1-test",
+  "version": 3,
+  "label": "v1.2-test",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Oyun alani boyutlandirma hatasi duzeltildi, ust centik boslugu eklendi ve mobil kontrol metni iyilestirildi.",
-  "size_kb": 195.2,
-  "updated_at": "2026-12-14 03:40:00"
+  "notes": "Kamera centigi icin ust HUD ve Ana Menu guvenli bosluklari eklendi, alt kaydirma payi ayarlandi, F11 metinleri temizlendi.",
+  "size_kb": 195.5,
+  "updated_at": "2026-12-14 03:52:00"
 }
