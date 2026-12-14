@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "label": "v1.0-test",
+  "version": 2,
+  "label": "v1.1-test",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Ilk test surumu: 15 Istilaci, Atlas, 4 Skill, Magaza, Kozmetikler, Gunluk Kutu, Liderlik, TR/EN, Ses Efektleri.",
-  "size_kb": 194.3,
-  "updated_at": "2026-12-14 03:20:00"
+  "notes": "Oyun alani boyutlandirma hatasi duzeltildi, ust centik boslugu eklendi ve mobil kontrol metni iyilestirildi.",
+  "size_kb": 195.2,
+  "updated_at": "2026-12-14 03:40:00"
 }
