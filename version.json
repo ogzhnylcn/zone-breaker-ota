@@ -1,8 +1,8 @@
 {
-  "version": 6,
-  "label": "v2.1-test",
+  "version": 7,
+  "label": "v2.2-test",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Performans & Yerel FPS (60/90/120Hz) optimizasyonu: statik arka plan onbellegi, GPU golge temizligi ve kare hizi sinirsiz akici hareket.",
-  "size_kb": 227.2,
-  "updated_at": "2026-12-16 20:10:00"
+  "notes": "Yerel ekran FPS (60/90/120Hz) performans duzeltmesi + Profil ekraninda onayli [TEST] Profili Sifirla butonu eklendi.",
+  "size_kb": 229.4,
+  "updated_at": "2026-12-16 20:13:00"
 }
