@@ -1,8 +1,8 @@
 {
-  "version": 8,
-  "label": "v1.2.3",
+  "version": 9,
+  "label": "v1.2.4",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "120 FPS saf GPU Shader dairesel acilis: Asama sonundaki yuvarlak resim acilisi artik sifir CPU yukuyle ve sifir FPS dususuyle jilet gibi akici acilir!",
-  "size_kb": 9469.6,
-  "updated_at": "2026-12-17 02:14:30"
+  "notes": "Yeni HD AI Temalar (2'ser Sahne): Sakura Dolunayi, Pagoda Gun Batimi ve Yildizli Selale eklendi! Eski 7 resimli tema kaldirildi, ozel ortam parcaciklari ve portre magaza onizlemeleri eklendi.",
+  "size_kb": 7427.3,
+  "updated_at": "2026-12-17 02:45:00"
 }
