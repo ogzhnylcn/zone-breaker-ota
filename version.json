@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "label": "v1.0.1",
+  "version": 3,
+  "label": "v1.1.0",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Magaza hiz ve kaydirma duzeltmesi: Ikon & Iz ve Temalar sekmeleri artik aninda acilir (donma giderildi), kartlarin uzerinden dokunmatik kaydirma tamamen duzeltildi, ana menu arka plan gorseli sabit tutuldu.",
-  "size_kb": 4574.7,
-  "updated_at": "2026-12-16 23:03:00"
+  "notes": "Buyuk icerik guncellemesi: 12 saatlik ODUL, 7 temada 5'er farkli sahne (35 sahne!) + Rastgele Tema ayari, Dalga 3 yeni yaratik Kenar Kivilcimi (16. varlik), Buyuk Kesim kutlama yazilari & ekran sarsintisi, temaya ozel ortam parcaciklari ve Son Sans (+1 Kalple Devam)!",
+  "size_kb": 9424.6,
+  "updated_at": "2026-12-16 23:46:00"
 }
