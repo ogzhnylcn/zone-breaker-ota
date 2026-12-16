@@ -1,8 +1,8 @@
 {
-  "version": 4,
-  "label": "v1.3-test",
+  "version": 5,
+  "label": "v2.0-test",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Isimli Liderlik Tablosu (son girilen ismi hatirlar), centik altindan baslayan ekran ayari ve temiz acilis ikonu.",
-  "size_kb": 198.2,
-  "updated_at": "2026-12-14 04:01:00"
+  "notes": "Buyuk Gorsel & Denge Guncellemesi (v2.0): Premium Siber/Plazma & Mekanik 15 varlik, Dev sok dalgasi, Zincirli kopup dagilma-birlesme, Nabiz dikenleri, Kirik Seken havada yon degistirme, Deparci/Frenci hedefli hizlanma, Pire +%75, Hayalet duman izi, Isinlayici ani sok halkasi, patlama/slow-mo efektleri, ikonlu menu ve kitap gorunumlu Yaratik Gunlugu!",
+  "size_kb": 227.0,
+  "updated_at": "2026-12-16 20:06:00"
 }
