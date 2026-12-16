@@ -1,8 +1,8 @@
 {
-  "version": 4,
-  "label": "v1.1.1",
+  "version": 5,
+  "label": "v1.2.0",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Interaktif Dalga Sandigi animasyonu (sallanan sandik, dokunarak acma, isik huzmesi & konfeti patlamasi ve resimli Elmas / Canli Yetenek / +1 Kalp odul kartlari) + OTA metin yenileme duzeltmesi (ODUL ve 12 saatlik aciklama aninda guncellenir).",
-  "size_kb": 9439.7,
-  "updated_at": "2026-12-17 00:05:00"
+  "notes": "Tam arayuz yenilemesi: Ilk giris (Misafir + Takma Ad / Google Play yakinda), Sampiyonlar Podyumlu ve filtreli Liderlik Tablosu, canli avatar & rutbeli Oyuncu Profili, sallanan patlayan animasyonlu 12 Saatlik Odul Kutusu, Ayarlar'da ad degistirme & zarif surum alt bilgisi!",
+  "size_kb": 9467.1,
+  "updated_at": "2026-12-17 00:34:00"
 }
