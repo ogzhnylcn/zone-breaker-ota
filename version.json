@@ -1,8 +1,8 @@
 {
-  "version": 3,
-  "label": "v1.1.0",
+  "version": 4,
+  "label": "v1.1.1",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Buyuk icerik guncellemesi: 12 saatlik ODUL, 7 temada 5'er farkli sahne (35 sahne!) + Rastgele Tema ayari, Dalga 3 yeni yaratik Kenar Kivilcimi (16. varlik), Buyuk Kesim kutlama yazilari & ekran sarsintisi, temaya ozel ortam parcaciklari ve Son Sans (+1 Kalple Devam)!",
-  "size_kb": 9424.6,
-  "updated_at": "2026-12-16 23:46:00"
+  "notes": "Interaktif Dalga Sandigi animasyonu (sallanan sandik, dokunarak acma, isik huzmesi & konfeti patlamasi ve resimli Elmas / Canli Yetenek / +1 Kalp odul kartlari) + OTA metin yenileme duzeltmesi (ODUL ve 12 saatlik aciklama aninda guncellenir).",
+  "size_kb": 9439.7,
+  "updated_at": "2026-12-17 00:05:00"
 }
