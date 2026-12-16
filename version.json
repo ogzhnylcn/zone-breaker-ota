@@ -1,8 +1,8 @@
 {
-  "version": 7,
-  "label": "v2.2-test",
+  "version": 8,
+  "label": "v3.0-test",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Yerel ekran FPS (60/90/120Hz) performans duzeltmesi + Profil ekraninda onayli [TEST] Profili Sifirla butonu eklendi.",
-  "size_kb": 229.4,
-  "updated_at": "2026-12-16 20:13:00"
+  "notes": "Sicak Modern Premium Arcade arayuz yenilemesi (3B logo, Rubik oyun fontu, parlak 3B butonlar, 4 alt 3B ikon, yeni arena arkaplani ve HUD) + Profil Sifirlama (Atlas dahil) kesin duzeltme.",
+  "size_kb": 2903.0,
+  "updated_at": "2026-12-16 20:55:00"
 }
