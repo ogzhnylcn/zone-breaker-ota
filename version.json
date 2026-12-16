@@ -1,8 +1,8 @@
 {
-  "version": 9,
+  "version": 10,
   "label": "v3.1-test",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
   "notes": "Tum bozuk/eski metin anahtarlari (reset_profile_btn, journal_page, Gunluk, Kutu) OTA garantili sozlukle duzeltildi + Magaza'ya tum sekmeler icin canli animasyonlu kare onizlemeler + Ayarlar'a modern ikonlu ac/kapa anahtarlari eklendi.",
   "size_kb": 2938.7,
-  "updated_at": "2026-12-16 21:42:00"
+  "updated_at": "2026-12-16 21:45:00"
 }
