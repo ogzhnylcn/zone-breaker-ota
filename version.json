@@ -1,8 +1,8 @@
 {
-  "version": 1,
-  "label": "v1.0.0",
+  "version": 2,
+  "label": "v1.0.1",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Zone Breaker v1.0.0 temiz surum: S1 3B uygulama simgesi, 8 arena temasi (resim acmali & dokulu), 13 kesim izi, 7 oyuncu ikonu, canli onizlemeli Magaza, modern Ayarlar ve Yetenekler arayuzu.",
-  "size_kb": 4570.1,
-  "updated_at": "2026-12-16 22:50:00"
+  "notes": "Magaza hiz ve kaydirma duzeltmesi: Ikon & Iz ve Temalar sekmeleri artik aninda acilir (donma giderildi), kartlarin uzerinden dokunmatik kaydirma tamamen duzeltildi, ana menu arka plan gorseli sabit tutuldu.",
+  "size_kb": 4574.7,
+  "updated_at": "2026-12-16 23:03:00"
 }
