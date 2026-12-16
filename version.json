@@ -1,8 +1,8 @@
 {
-  "version": 6,
-  "label": "v1.2.1",
+  "version": 7,
+  "label": "v1.2.2",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Oynanis cilasi: Asama bitince 2.5sn yaratik patlamasi & tam resim acilisi, altta 4 tek-dokunuslu Yetenek tusu, Xiaomi/Android geri hareketi yonetimi & cikis onayi, buyuk kesimlerde 0ms takilmasiz yeni byte motoru!",
-  "size_kb": 9471.7,
-  "updated_at": "2026-12-17 01:13:00"
+  "notes": "Xiaomi/Android geri hareketinde aninda kapanma duzeltildi (quit_on_go_back kapatildi + cift-tetikleme korumasi) + asama bitince kalan karanlik alanin parlayan yuvarlak dalga seklinde genisleyerek resmi acmasi eklendi!",
+  "size_kb": 9469.3,
+  "updated_at": "2026-12-17 01:24:00"
 }
