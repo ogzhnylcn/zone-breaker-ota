@@ -1,8 +1,8 @@
 {
-  "version": 10,
-  "label": "v1.2.5",
+  "version": 11,
+  "label": "v1.2.6",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Yumusak pencere ve sahne gecis animasyonlari, sade Ayarlar/Gunluk arayuzu, Zor Mod yerine Normal + Dikey Bolucu (Yakinda) secimi ve Dalga Sandigi 2x Odul butonu eklendi!",
-  "size_kb": 7435.5,
-  "updated_at": "2026-12-17 03:22:00"
+  "notes": "5 Yeni HD AI Tema (15 Yeni Sahne): Mercan Resifi, Kuzey Isiklari, Altin Piramitler, Buyulu Kristal Orman ve Siber Neon Sehir eklendi! Her temaya ozel parcaciklar ve WebP boyut optimizasyonu (5.2 MB).",
+  "size_kb": 5348.9,
+  "updated_at": "2026-12-17 19:46:00"
 }
