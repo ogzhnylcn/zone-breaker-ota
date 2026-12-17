@@ -1,8 +1,8 @@
 {
-  "version": 17,
-  "label": "v1.3.2",
+  "version": 18,
+  "label": "v1.3.3",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Joystick secenegi tamamen kaldirildi (temiz Kaydirma kontrolu) ve cizgi cekme sesi bozulmadan kesintisiz sonsuz donguye (LOOP_FORWARD WAV) donusturuldu!",
-  "size_kb": 5717.7,
-  "updated_at": "2026-12-17 23:34:00"
+  "notes": "Kosu icinde canli altin YENI REKOR seridi, REKOR sayaci altin nabiz efekti ve cakismasiz canli NEW RECORD seslendirmesi eklendi!",
+  "size_kb": 5724.0,
+  "updated_at": "2026-12-17 23:49:00"
 }
