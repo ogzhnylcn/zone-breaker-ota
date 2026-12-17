@@ -1,8 +1,8 @@
 {
-  "version": 18,
-  "label": "v1.3.3",
+  "version": 19,
+  "label": "v1.3.4",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Kosu icinde canli altin YENI REKOR seridi, REKOR sayaci altin nabiz efekti ve cakismasiz canli NEW RECORD seslendirmesi eklendi!",
-  "size_kb": 5724.0,
-  "updated_at": "2026-12-17 23:49:00"
+  "notes": "Varsayilan Siber Gece temasi 3 ozel HD Zone Breaker sahnesiyle (Kristal Portal, Zone Breaker Aniti, Kozmik Cekirdek) donusumlu hale getirildi!",
+  "size_kb": 5986.0,
+  "updated_at": "2026-12-18 00:18:00"
 }
