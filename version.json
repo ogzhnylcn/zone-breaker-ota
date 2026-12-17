@@ -1,8 +1,8 @@
 {
-  "version": 11,
-  "label": "v1.2.6",
+  "version": 12,
+  "label": "v1.2.7",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "5 Yeni HD AI Tema (15 Yeni Sahne): Mercan Resifi, Kuzey Isiklari, Altin Piramitler, Buyulu Kristal Orman ve Siber Neon Sehir eklendi! Her temaya ozel parcaciklar ve WebP boyut optimizasyonu (5.2 MB).",
-  "size_kb": 5348.9,
-  "updated_at": "2026-12-17 19:46:00"
+  "notes": "Coskulu Ingilizce Arcade Spiker Seslendirmesi eklendi: Buyuk kesimlerde NICE / AMAZING / LEGENDARY / UNBELIEVABLE, dalga sonunda PERFECT ve yeni rekorda NEW RECORD!",
+  "size_kb": 5603.6,
+  "updated_at": "2026-12-17 20:14:00"
 }
