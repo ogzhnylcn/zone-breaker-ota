@@ -1,8 +1,8 @@
 {
-  "version": 14,
-  "label": "v1.2.9",
+  "version": 15,
+  "label": "v1.3.0",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Buyuk kesim kutlama yazilari (GUZEL KESIM / HARIKA / EFSANE / DESTANSI) artik ekranin ortasi yerine dogrudan kestigin bolgenin merkezinde cikar!",
-  "size_kb": 5635.3,
-  "updated_at": "2026-12-17 21:54:00"
+  "notes": "Ozel Studiyo Ses Paketi: Yeni kesim sesi, yumusak buton tik sesi, cizgi cekerken akici lazer serit sesi ve Asama 1-4 sonunda coskulu GREAT! seslendirmesi eklendi!",
+  "size_kb": 5738.6,
+  "updated_at": "2026-12-17 22:55:00"
 }
