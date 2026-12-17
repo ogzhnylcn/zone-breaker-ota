@@ -1,8 +1,8 @@
 {
-  "version": 15,
-  "label": "v1.3.0",
+  "version": 16,
+  "label": "v1.3.1",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Ozel Studiyo Ses Paketi: Yeni kesim sesi, yumusak buton tik sesi, cizgi cekerken akici lazer serit sesi ve Asama 1-4 sonunda coskulu GREAT! seslendirmesi eklendi!",
-  "size_kb": 5738.6,
-  "updated_at": "2026-12-17 22:55:00"
+  "notes": "Yeni 'NICE CUT!' sesi eklendi ve tum kesim yazilari seslerle birebir esitlendi: GUZEL KESIM!/NICE CUT!, HARIKA!/AMAZING!, EFSANE!/LEGENDARY!, DESTANSI!!/UNBELIEVABLE!!",
+  "size_kb": 5758.4,
+  "updated_at": "2026-12-17 23:18:00"
 }
