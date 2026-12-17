@@ -1,8 +1,8 @@
 {
-  "version": 12,
-  "label": "v1.2.7",
+  "version": 13,
+  "label": "v1.2.8",
   "pck_url": "https://raw.githubusercontent.com/ogzhnylcn/zone-breaker-ota/main/patch.pck",
-  "notes": "Coskulu Ingilizce Arcade Spiker Seslendirmesi eklendi: Buyuk kesimlerde NICE / AMAZING / LEGENDARY / UNBELIEVABLE, dalga sonunda PERFECT ve yeni rekorda NEW RECORD!",
-  "size_kb": 5603.6,
-  "updated_at": "2026-12-17 20:14:00"
+  "notes": "Yeni 44.1 kHz Kristal-Pop Kesim Sesleri: Eski garip 'bizt bizt' sesi tamamen kaldirildi! Ufak kesimlerde cam-pop + seri kesimlerde tatli tizlesen kombo tonu, buyuk kesimlerde ise kristal tinili arpej eklendi.",
+  "size_kb": 5635.1,
+  "updated_at": "2026-12-17 20:42:00"
 }
